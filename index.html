@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Me Gustas Auténtica</title>
+<meta name="claude:search" content="Catálogo lookbook de ropita y accesorios para mujeres. Muestra prendas con precio, cuotas, talles y colores; la clienta elige y toca un botón que abre WhatsApp con el pedido escrito, o copia la consulta para Instagram. Incluye consulta de medidas, medios de pago y envíos. Estilo nude y delicado con logo redondo y corona dorada, como una tienda online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Cormorant+Garamond:wght@500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a small, delicate women's clothing shop, coqueta and warm
+   IDEA her round nude logo tag + a clothing rail: garments hang, each card is a hang tag
+   PICTURE the logo disc and a rail of hanging pieces in the hero; each card draws its garment in the chosen colour
+   COLOUR blush-white ground, nude field from her logo, cocoa ink, dusty rose accent
+   TYPE Parisienne script + Cormorant small caps (from her logo) + DM Sans text
+   LAYOUT hero band: wordmark and collection top-left, rail across the full width beneath; filters; grid of 3-4 cards; sizes and buying info in two columns; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#fdf9f6,#1a1411);--ink:light-dark(#3b2920,#f4e9e1);--soft:light-dark(#7a6458,#b9a598);--lav:light-dark(#ecd8ca,#2e221c);--lav2:light-dark(#f6ebe3,#221a16);--tom:#b8606c;--line:light-dark(#ecdfd6,#3a2d26);--card:light-dark(#ffffff,#211915)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:-.01em;line-height:1.05;margin:0}
+.hero{background:var(--lav);padding-bottom:0}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 40px}
+.brand{display:flex;align-items:center;gap:clamp(14px,2.5vw,28px)}
+.logo{display:block;width:clamp(150px,20vw,230px);height:auto;filter:drop-shadow(0 6px 14px rgba(59,41,32,.18))}
+.logo.sm{width:110px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.disc{display:none;flex:none;width:clamp(96px,14vw,150px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fbf1ea,#e3c7b6);box-shadow:0 0 0 6px color-mix(in srgb,var(--bg) 70%,transparent);display:grid;place-content:center;text-align:center;color:#3b2920}
+.disc i{font:clamp(26px,3.6vw,38px)/1 Parisienne,cursive;font-style:normal}
+.disc small{font:600 clamp(9px,1.1vw,12px) "Cormorant Garamond",serif;letter-spacing:.18em;margin-top:2px}
+.name i{display:block;font:clamp(56px,9vw,104px)/.9 Parisienne,cursive;font-style:normal}
+.name span{display:block;font:600 clamp(18px,2.4vw,28px) "Cormorant Garamond",serif;letter-spacing:.3em;margin-top:18px}
+.coll{max-width:30em}
+.coll h2{font-size:clamp(30px,4vw,46px);margin-bottom:8px}
+.coll p{margin:0;font-size:17px}
+.rail{margin-top:10px}
+.rail svg{display:block;width:100%;height:auto;overflow:visible}
+.fiesta{text-align:center;margin:6px 0 0;padding-bottom:14px}
+.fiesta b{display:block;font:clamp(40px,6vw,64px)/1 Parisienne,cursive;font-weight:400;color:var(--tom)}
+.fiesta span{display:block;margin-top:6px;font-size:17px}
+.tw{animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25}}
+.bb{transform-box:fill-box;transform-origin:50% 0;animation:sw 5s ease-in-out infinite}
+@keyframes sw{25%{transform:rotate(3deg)}75%{transform:rotate(-3deg)}}
+@media(prefers-reduced-motion:reduce){.tw,.bb{animation:none}}
+.yo{background:var(--bg)}
+.yo .wrap{display:flex;align-items:center;gap:clamp(20px,4vw,48px);max-width:860px}
+.yo img{flex:none;width:clamp(120px,18vw,180px);aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 0 0 6px #fff,0 0 0 7px #d4ad4a}
+.yo h2 i{font:clamp(34px,4.6vw,48px)/1 Parisienne,cursive;font-style:normal;color:var(--tom)}
+.yo p{margin:8px 0 0;font-size:17px}
+@media(max-width:600px){.yo .wrap{flex-direction:column;text-align:center}}
+.note{background:var(--ink);color:var(--bg);font-size:14px;padding:10px max(5vw,16px);text-align:center}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.chips{display:flex;gap:8px;overflow-x:auto;max-width:1240px;margin:0 auto;scrollbar-width:none}
+.chip{flex:none;font:500 15px "DM Sans",sans-serif;min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chip:focus-visible,.sz:focus-visible,.dot:focus-visible,.buy:focus-visible{outline:3px solid var(--tom);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px 22px}
+.item{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.pic{position:relative;aspect-ratio:3/4;display:grid;place-items:center;overflow:hidden}
+.gal{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal img{flex:none;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.gbtn{position:absolute;bottom:10px;width:36px;height:36px;border-radius:50%;border:0;background:color-mix(in srgb,#fff 85%,transparent);color:#3b2920;font-size:18px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.gbtn.prev{right:52px}.gbtn.next{right:10px}
+.gbtn::after{content:"";position:absolute;inset:-4px}
+.gcount{position:absolute;bottom:16px;left:12px;background:color-mix(in srgb,#000 45%,transparent);color:#fff;font-size:13px;padding:2px 8px;border-radius:99px}
+.pic svg{width:72%;height:86%}
+.gal img{cursor:zoom-in}
+.zoom{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;background:color-mix(in srgb,#fff 85%,transparent);color:#3b2920;cursor:pointer;display:grid;place-items:center}
+.zoom svg{width:18px;height:18px}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(28,18,14,.97);display:none}
+.lb.on{display:block}
+.lbgal{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.lbgal::-webkit-scrollbar{display:none}
+.lbgal img{flex:none;width:100%;height:100%;object-fit:contain;scroll-snap-align:start;padding:56px 12px}
+.lbx,.lbb{position:absolute;border:0;border-radius:50%;width:44px;height:44px;background:rgba(255,255,255,.9);color:#3b2920;font-size:24px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.lbx{top:10px;right:10px}
+.lbb{top:50%;transform:translateY(-50%)}
+.lbb.prev{left:10px}.lbb.next{right:10px}
+.lbn{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:#fff;font-size:14px}
+.lbt{position:absolute;top:20px;left:16px;color:#fff;font-size:14px;max-width:55%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag{position:absolute;top:12px;left:12px;background:#d4ad4a;color:#3b2920;font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px}
+.new{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#b8606c;margin-bottom:2px}
+.tag.op{background:var(--tom);color:#fff;z-index:2}
+.tag.vend{background:var(--ink);color:var(--bg);z-index:2}
+.sold .gal img,.sold .pic>svg{filter:grayscale(.55) opacity(.7)}
+.sold h3,.sold .price{opacity:.6}
+.sold .price{text-decoration:line-through}
+.price s{font-weight:400;font-size:14px;color:var(--soft);margin-right:6px}
+.price.op{color:var(--tom)}
+.combo{grid-column:1/-1;background:var(--lav);border-radius:18px;padding:22px 24px;text-align:center}
+.combo b{display:block;font:clamp(34px,4.6vw,48px)/1.1 Parisienne,cursive;font-weight:400;color:var(--tom)}
+.combo span{display:block;margin-top:6px;font-size:17px}
+.body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:12px;flex:1}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.item h3{font-size:22px;flex:1}
+.cuotas{font-size:13px;color:var(--soft);margin-top:-8px}
+.price{flex:none;font-weight:700;font-size:17px;white-space:nowrap}
+.desc{margin:0;color:var(--soft);font-size:15px}
+.lbl{font-size:13px;color:var(--soft);margin-bottom:6px}
+.lbl b{color:var(--ink);font-weight:500}
+.dots,.sizes{display:flex;flex-wrap:wrap;gap:8px}
+.dot{width:32px;height:32px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0;position:relative}
+.dot::after{content:"";position:absolute;inset:-6px}
+.dot[aria-pressed=true]{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}
+.sz{min-width:44px;height:40px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:500 15px "DM Sans",sans-serif;cursor:pointer}
+.sz[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sz:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.sizes.warn{animation:nudge .35s}
+.hint{font-size:13px;color:var(--tom);min-height:1em;margin-top:4px}
+.acts{margin-top:auto;display:grid;gap:8px}
+.buy{display:flex;text-align:center;padding:0 8px;align-items:center;justify-content:center;min-height:48px;border-radius:12px;background:var(--tom);color:#fff;font-weight:700;text-decoration:none;font-size:16px}
+.buy:hover{filter:brightness(1.07)}
+.buy.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink);min-height:44px;font-weight:500}
+@keyframes nudge{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@media(prefers-reduced-motion:reduce){.sizes.warn{animation:none}}
+.sec h2{font-size:clamp(30px,4vw,42px);margin-bottom:18px}
+.info{background:var(--lav2)}
+.cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+thead th{border-bottom:2px solid var(--ink);font-weight:700}
+.small{font-size:14px;color:var(--soft);margin-top:10px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start}
+.steps svg{width:44px;height:44px}
+.steps b{display:block}
+.foot{background:var(--ink);color:var(--bg)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:end}
+.foot .name i{font-size:56px}.foot .name span{font-size:16px}
+.foot a{color:inherit}
+.empty{grid-column:1/-1;text-align:center;color:var(--soft);padding:40px 0}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.buy .w{display:none}.brand{flex-direction:column;align-items:flex-start}.logo{width:140px}.disc{display:none}table{font-size:13px}th,td{padding:8px 4px}.grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 12px}.item h3{font-size:20px}.body{padding:12px}.row{flex-direction:column;gap:2px}.desc{font-size:14px}.dot{width:28px;height:28px}.sz{min-width:40px}}
+@media(max-width:380px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><img class="logo" src="logo.png" alt=""><h1 class="vh">Me gustas Auténtica</h1></div>
+      <div class="coll">
+        <h2>Nueva temporada</h2>
+        <p>Ropita y accesorios para mujeres auténticas. Elegí tu talle y color, y pedila por WhatsApp o Instagram. Pagá con transferencia o en 3 cuotas sin interés.</p>
+      </div>
+    </div>
+    <div class="rail"><svg id="rail" aria-hidden="true"></svg><p class="fiesta"><b>Se viene la Navidad</b><span>Regalá (o regalate) algo auténtico para estas fiestas ✨</span></p></div>
+  </div>
+</header>
+<div class="note">Envíos a todo el país · Transferencia, débito o 3 cuotas sin interés</div>
+
+<nav class="bar" aria-label="Filtrar prendas"><div class="chips" id="chips"></div></nav>
+
+<main class="band">
+  <div class="wrap grid" id="grid"></div>
+</main>
+
+<section class="band info sec" id="talles">
+  <div class="wrap cols">
+    <div>
+      <h2>Talles y medidas</h2>
+      <p>Cada prenda calza distinto, así que te paso las medidas exactas de la que te guste. Escribime y te ayudo a elegir.</p>
+      <div class="acts" style="max-width:420px"><a class="buy" href="https://wa.me/5492284711729?text=Hola!%20Quer%C3%ADa%20consultar%20las%20medidas%20de%20una%20prenda%20del%20cat%C3%A1logo." target="_blank" rel="noopener">Consultar por WhatsApp</a><a class="buy alt" href="https://ig.me/m/megustas_autentica" target="_blank" rel="noopener">Por Instagram</a></div>
+    </div>
+    <div>
+      <h2>Cómo comprar</h2>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="band yo sec" id="georgina">
+  <div class="wrap">
+    <img src="fotos/georgina.jpg" alt="Georgina, de Me Gustas Auténtica" loading="lazy">
+    <div>
+      <h2><i>Hola, soy Georgina</i> 👋</h2>
+      <p>Detrás de Me Gustas Auténtica estoy yo, desde Laprida. Elijo cada prenda pensando en mujeres que quieren verse lindas, cancheras y, sobre todo, ellas mismas.</p>
+      <p>Escribime cuando quieras: te asesoro con el talle, te mando más fotos o te ayudo a armar el look. 💛</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band foot">
+  <div class="wrap">
+    <div>
+      <img class="logo sm" src="logo.png" alt="Me gustas Auténtica">
+      <p style="margin:6px 0 0">Laprida, Buenos Aires · Envíos a todo el país</p>
+    </div>
+    <div>
+      <p style="margin:0">WhatsApp: <a href="https://wa.me/5492284711729">2284 71-1729</a> · Instagram: <a href="https://www.instagram.com/megustas_autentica/">@megustas_autentica</a> · TikTok: <a href="https://www.tiktok.com/@me.gustas.autentica">@me.gustas.autentica</a></p>
+      <p style="margin:0">Débito, crédito en 3 cuotas sin interés y transferencia</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+const IG = 'https://ig.me/m/megustas_autentica';
+const WA = '5492284711729';
+const SHAPES = {
+  remera: 'M60 34 L86 24 Q100 38 114 24 L140 34 L174 66 L154 88 L142 78 L142 206 L58 206 L58 78 L46 88 L26 66 Z',
+  vestido: 'M80 18 L86 18 L90 62 L110 62 L114 18 L120 18 L128 72 Q142 140 164 208 Q100 218 36 208 Q58 140 72 72 Z',
+  pantalon: 'M60 18 L140 18 L150 208 L110 208 L100 82 L90 208 L50 208 Z',
+  camisa: 'M62 30 L88 20 L100 42 L112 20 L138 30 L172 150 L150 156 L140 92 L140 208 L60 208 L60 92 L50 156 L28 150 Z',
+  pollera: 'M68 40 L132 40 L162 198 Q100 212 38 198 Z',
+  campera: 'M56 32 L86 20 L100 58 L114 20 L144 32 L178 168 L154 175 L146 104 L146 208 L54 208 L54 104 L46 175 L22 168 Z',
+  top: 'M70 52 L80 22 L86 22 L84 50 Q100 60 116 50 L114 22 L120 22 L130 52 L134 118 L66 118 Z',
+  short: 'M58 56 L142 56 L150 158 L108 158 L100 102 L92 158 L50 158 Z',
+  bolso: 'M46 92 L154 92 L162 200 Q100 208 38 200 Z'
+};
+const DETAIL = {
+  remera: '<path d="M86 24 Q100 44 114 24" fill="none"/>',
+  vestido: '<path d="M72 72 Q100 80 128 72" fill="none"/>',
+  pantalon: '<path d="M60 34 L140 34 M100 34 L100 82" fill="none"/>',
+  camisa: '<path d="M100 42 L100 208" fill="none"/><g class="btn"><circle cx="106" cy="70" r="2.5"/><circle cx="106" cy="110" r="2.5"/><circle cx="106" cy="150" r="2.5"/><circle cx="106" cy="190" r="2.5"/></g>',
+  pollera: '<path d="M68 52 L132 52 M88 52 L80 204 M112 52 L120 204" fill="none"/>',
+  campera: '<path d="M100 58 L100 208 M62 150 L86 150 M114 150 L138 150" fill="none"/>',
+  top: '<path d="M84 50 Q100 60 116 50" fill="none"/>',
+  short: '<path d="M58 70 L142 70" fill="none"/>',
+  bolso: '<path d="M72 92 Q72 40 100 40 Q128 40 128 92" fill="none" stroke-width="6"/><path d="M46 112 L154 112" fill="none"/>'
+};
+const C = {crudo:['Crudo','#f1ead9'],salvia:['Verde salvia','#9aae8c'],chococrudo:['Chocolate y crudo','repeating-linear-gradient(180deg,#efe6d6 0 5px,#4a2c22 5px 10px)'],rosabordo:['Rosa y bordó','repeating-linear-gradient(180deg,#f2b8c6 0 5px,#6e1f3a 5px 10px)'],militar:['Verde militar','#6b7550'],jeancel:['Jean celeste','#9fb6d1'],grisgast:['Gris gastado','#6b6a6c'],lima:['Lima','#ece6a2'],azul:['Azul','#2b3346'],celestep:['Celeste pastel','#cfd8e6'],verdenev:['Verde nevado','#a9ad9f'],topo:['Gris topo','#55545e'],tiza:['Tiza','#e6e1d8'],marron:['Marrón','#5a3a28'],denim:['Azul denim','#3d5f95'],estampado:['Estampado','linear-gradient(135deg,#d9d35a,#f2a46a,#8a5a44)'],celestecl:['Celeste','#a9cbe6'],floral:['Estampado floral','linear-gradient(135deg,#e7a6e0,#f3a27c,#8fd3ec)'],blanco:['Blanco','#f7f4ef'],celeste:['Celeste','#a9cbe8'],nude:['Nude','#e3c4b0'],arena:['Arena','#d8c6a8'],rosa:['Rosa viejo','#d79aa2'],negro:['Negro','#2a2321'],jean:['Jean claro','#8fa9c9'],verde:['Verde agua','#a8d3c4'],suela:['Suela','#a86e45'],aqua:['Celeste agua','#bfe4e6'],terracota:['Terracota','#c97a5c'],rayablanco:['Blanco rayado','repeating-linear-gradient(90deg,#f7f4ef 0 5px,#3b3b46 5px 6px)'],grismel:['Gris melange','#b9bcc6'],rayagris:['Gris rayado','repeating-linear-gradient(90deg,#d5d8de 0 5px,#5d6170 5px 6px)'],rayabeige:['Beige rosado rayado','repeating-linear-gradient(90deg,#efd9cf 0 5px,#9b6d62 5px 6px)'],dorado:['Dorado y crudo','linear-gradient(135deg,#c9a86a,#efe3c6 55%,#b8955a)'],cebra:['Cebra verde y crudo','repeating-linear-gradient(120deg,#f1ede2 0 5px,#5f7766 5px 9px)'],bordo:['Bordó','#5e2230'],rosaclaro:['Rosa claro','#f2c6cb'],rayarosa:['Rayado rosa y blanco','repeating-linear-gradient(180deg,#f0b8d8 0 4px,#fbf7f2 4px 8px)']};
+const TILE = ['#f6e6dc','#eef0f4','#f3e1e1','#efe9df','#e6eef0','#f6ebe3'];
+const ITEMS = [
+  {id:'imp1',cat:'Abrigos',shape:'campera',name:'Impermeable Lima',price:64500,desc:'Con capucha y tira de ajuste en la cintura para un calce más canchero. Puños elásticos y bolsillos.',colors:['lima'],sizes:['L'],tag:'',photos:['fotos/impermeable-lima-puesto-1.jpg','fotos/impermeable-lima-puesto-2.jpg','fotos/impermeable-lima-puesto-3.jpg','fotos/impermeable-lima-1.jpg','fotos/impermeable-lima-2.jpg']},
+  {id:'imp2',sold:true,cat:'Abrigos',shape:'campera',name:'Impermeable Azul',price:64500,desc:'Con detalle de brodería en las mangas, capucha desmontable y ajuste en la cintura para un calce más canchero.',colors:['azul'],sizes:['XL'],tag:'',photos:['fotos/impermeable-azul-1.jpg','fotos/impermeable-azul-2.jpg','fotos/impermeable-azul-3.jpg']},
+  {id:'imp3',sold:true,cat:'Abrigos',shape:'campera',name:'Impermeable Celeste',price:55000,desc:'Celeste pastel, sin capucha, con cintura fruncida tipo bomber. Cuello alto con cierre y puños elásticos.',colors:['celestep'],sizes:['M'],tag:'',photos:['fotos/impermeable-celeste-1.jpg','fotos/impermeable-celeste-2.jpg','fotos/impermeable-celeste-3.jpg']},
+  {id:'jean9',cat:'Abrigos',shape:'camisa',name:'Camisaco Crudo Crop',price:44000,desc:'Jean crudo de corte crop y oversize, con bolsillos grandes adelante y botones a presión. Sin flecos, con terminaciones prolijas. Fresco y re combinable: queda divino con bermudas y remeritas.',colors:['crudo'],sizes:['4'],tag:'New',photos:['fotos/camisaco-crudo-puesto-1.jpg','fotos/camisaco-crudo-puesto-2.jpg','fotos/camisaco-crudo-puesto-3.jpg','fotos/camisaco-crudo-1.jpg']},
+{id:'jean1',cat:'Abrigos',shape:'camisa',name:'Camisaco Verde Nevado',price:45500,desc:'Jean nevado oversize, con bordes desflecados, bolsillos grandes y botones a presión. Un básico canchero para tirarse encima de todo.',colors:['verdenev'],sizes:['3'],tag:'',photos:['fotos/camisaco-jean-puesto-1.jpg','fotos/camisaco-jean-puesto-2.jpg','fotos/camisaco-jean-1.jpg','fotos/camisaco-jean-2.jpg']},
+  {id:'jean3',cat:'Abrigos',shape:'camisa',name:'Camisaco Negro',price:45500,desc:'Jean negro oversize, con bordes desflecados, bolsillos grandes y botones a presión. Un básico canchero para tirarse encima de todo.',colors:['negro'],sizes:['3'],tag:'',photos:['fotos/camisaco-negro-puesto-1.jpg','fotos/camisaco-negro-puesto-2.jpg','fotos/camisaco-negro-1.jpg','fotos/camisaco-negro-2.jpg']},
+  {id:'jean4',cat:'Abrigos',shape:'camisa',name:'Camisaco Tiza',price:45500,desc:'Jean color tiza oversize, con bordes desflecados, bolsillos grandes y botones a presión. Un básico canchero para tirarse encima de todo.',colors:['tiza'],sizes:['3'],sold:true,tag:'',photos:['fotos/camisaco-tiza-puesto-1.jpg','fotos/camisaco-tiza-1.jpg','fotos/camisaco-tiza-2.jpg']},
+  {id:'jean5',cat:'Abrigos',shape:'camisa',name:'Camisaco Crop de Jean',price:40900,desc:'Corte crop en denim azul clásico, con bolsillos grandes adelante y botones al frente. Ideal con pantalones de tiro alto.',colors:['denim'],sizes:['3'],tag:'',photos:['fotos/camisaco-crop-jean-0.jpg','fotos/camisaco-crop-jean-puesto-2.jpg','fotos/camisaco-crop-jean-1.jpg']},
+  {id:'jean6',cat:'Abrigos',shape:'camisa',name:'Camisaco Gris Gastado',price:52000,desc:'Corte oversize en gris gastado, con texturas y detallecitos desflecados en toda la tela que le dan un aire súper canchero. Bolsillos grandes adelante y botones a presión.',colors:['grisgast'],sizes:['L'],tag:'New',photos:['fotos/camisaco-gastado-puesto-1.jpg','fotos/camisaco-gastado-puesto-2.jpg','fotos/camisaco-gastado-puesto-3.jpg','fotos/camisaco-gastado-1.jpg','fotos/camisaco-gastado-2.jpg','fotos/camisaco-gastado-3.jpg']},
+  {id:'jean7',cat:'Abrigos',shape:'camisa',name:'Camisaco Jean Celeste',price:52000,desc:'Corte oversize en jean celeste, con texturas y detallecitos desflecados en toda la tela que le dan un aire súper canchero. Bolsillos grandes adelante y botones a presión.',colors:['jeancel'],sizes:['L'],tag:'New',photos:['fotos/camisaco-celeste-puesto-1.jpg','fotos/camisaco-celeste-puesto-2.jpg','fotos/camisaco-celeste-puesto-3.jpg','fotos/camisaco-celeste-1.jpg','fotos/camisaco-celeste-2.jpg','fotos/camisaco-celeste-3.jpg']},
+  {id:'jean8',cat:'Abrigos',shape:'camisa',name:'Camisaco Verde Militar',price:45500,desc:'Verde militar oversize, con bordes desflecados, bolsillos grandes y botones a presión. Un básico canchero para tirarse encima de todo.',colors:['militar'],sizes:['3'],tag:'New',photos:['fotos/camisaco-militar-1.jpg','fotos/camisaco-militar-2.jpg']},
+  {id:'bla1',cat:'Abrigos',shape:'camisa',name:'Blazer Bordó Oversize',price:64000,desc:'Blazer bordó de corte oversize, todo forrado y con una sastrería impecable. Solapas, bolsillos y botón al frente, con puños que se pueden arremangar. Ideal para levantar cualquier look, con jean o de noche.',colors:['bordo'],sizes:['3XL'],tag:'',photos:['fotos/blazer-bordo-1.jpg','fotos/blazer-bordo-2.jpg']},
+  {id:'cam1',cat:'Blusas y camisas',shape:'camisa',name:'Camisa Bordada Blanca',price:42000,desc:'Tela súper liviana, con bordados en tonos azules en el pecho. Manga corta abullonada y botones al frente.',colors:['blanco'],sizes:['L'],tag:'',photos:['fotos/camisa-bordada-1.jpg','fotos/camisa-bordada-2.jpg','fotos/camisa-bordada-3.jpg']},
+  {id:'cam2',cat:'Blusas y camisas',shape:'camisa',name:'Camisa Bordada Marrón',price:42000,desc:'Tela súper liviana, con bordado blanco con toques bisón en el pecho. Manga corta abullonada y botones al frente.',colors:['marron'],sizes:['XL'],tag:'',photos:['fotos/camisa-bordada-marron-1.jpg','fotos/camisa-bordada-marron-2.jpg']},
+  {id:'cam3',cat:'Blusas y camisas',shape:'camisa',name:'Camisa Broderie Celeste',price:42000,desc:'Bordado calado tipo broderie, divino, con volados en los hombros. Manga corta abullonada y botones al frente.',colors:['celestecl'],sizes:['2XL'],tag:'',photos:['fotos/camisa-broderie-celeste-1.jpg','fotos/camisa-broderie-celeste-2.jpg']},
+  {id:'cam4',cat:'Blusas y camisas',shape:'camisa',name:'Camisa Broderie Blanca',price:42000,desc:'Bordado calado tipo broderie, divino, con volados en los hombros. Manga corta abullonada y botones al frente.',colors:['blanco'],sizes:['2XL'],tag:'',photos:['fotos/camisa-broderie-blanca-0.jpg','fotos/camisa-broderie-blanca-1.jpg']},
+  {id:'cam5',cat:'Blusas y camisas',shape:'camisa',name:'Camisa Broderie con Volados',price:30000,desc:'Blanca, de algodón calado tipo broderie con florcitas bordadas. Volados en los hombros y en el cuello, mangas cortas con frunce y volado, escote en V y botones al frente. Romántica y fresca para el verano.',colors:['blanco'],sizes:['M'],tag:'',photos:['fotos/blusa-volados-puesta-1.jpg','fotos/blusa-volados-2.jpg','fotos/blusa-volados-1.jpg']},
+{id:'rem2',cat:'Remeras',shape:'remera',name:'Remera Golondrinas',price:21000,desc:'Estampado de flores naranjas, golondrinas y lunas sobre ondas lima. Cuello tejido en coral y camel con brillitos de glitter dorado.',colors:['estampado'],sizes:['2XL'],tag:'',photos:['fotos/remera-golondrinas-puesta-1.jpg','fotos/remera-golondrinas-puesta-2.jpg','fotos/remera-golondrinas-1.jpg','fotos/remera-golondrinas-2.jpg']},
+  {id:'rem3',cat:'Remeras',shape:'remera',name:'Remera Lovely',price:21000,desc:'Negra con estampa de flores y la palabra Lovely en rosa. Cuello tejido en rosa y camel con brillitos de glitter dorado.',colors:['negro'],sizes:['S'],tag:'',photos:['fotos/remera-lovely-1.jpg','fotos/remera-lovely-2.jpg']},
+  {id:'rem4',cat:'Remeras',shape:'remera',name:'Remera Donata',price:21000,desc:'Negra con estampa de íconos en blanco y dorado: moño, corazón, flor, cerezas y estrellas. Cuello tejido en verdes con brillitos de glitter dorado.',colors:['negro'],sizes:['L'],tag:'',photos:['fotos/remera-donata-puesta-1.jpg','fotos/remera-donata-puesta-2.jpg','fotos/bermuda-salvia-1.jpg','fotos/remera-donata-1.jpg','fotos/remera-donata-2.jpg']},
+  {id:'rem5',cat:'Remeras',shape:'remera',name:'Remera Fresh',price:21000,desc:'Negra con estampa de un ramo de flores en una lata Fresh, en tonos rosa, naranja y beige. Cuello tejido en coral y camel con brillitos de glitter dorado.',colors:['negro'],sizes:['L'],tag:'',photos:['fotos/remera-fresh-puesta-1.jpg','fotos/remera-fresh-puesta-2.jpg','fotos/remera-fresh-1.jpg','fotos/remera-fresh-2.jpg']},
+  {id:'rem6',cat:'Remeras',shape:'remera',name:'Remera Blossom',price:21000,desc:'Negra con estampa de flor animal print y la palabra Blossom en tonos nude y rosa. Cuello tejido en coral y camel con brillitos de glitter dorado.',colors:['negro'],sizes:['M'],tag:'',photos:['fotos/remera-blossom-1.jpg','fotos/remera-blossom-2.jpg']},
+  {id:'rem7',cat:'Remeras',shape:'remera',name:'Remera Abejas',price:23000,desc:'Blanca, corte oversize: es talle S pero calza como un M/L. Estampa de corazones, flores rosas y abejitas, con un detalle divino en la manga. Cuello con glitter plateado.',colors:['blanco'],sizes:['S'],tag:'',photos:['fotos/remera-abejas-1.jpg','fotos/remera-abejas-2.jpg','fotos/remera-abejas-3.jpg']},
+  {id:'rem8',cat:'Remeras',shape:'remera',name:'Remera You\'ve Got This',price:21000,desc:'Rayada rosa y blanca, corte oversize. Estampa de flores con la frase You\'ve Got This en rojo coral. Cuello tejido camel y rosa con brillitos de glitter dorado.',colors:['rayarosa'],sizes:['M'],tag:'',photos:['fotos/remera-yougotthis-puesta-1.jpg','fotos/remera-yougotthis-puesta-2.jpg','fotos/bermuda-brillos-1.jpg','fotos/remera-yougotthis-1.jpg','fotos/remera-yougotthis-2.jpg']},
+  {id:'rem9',cat:'Remeras',shape:'remera',name:'Remera Calada Celeste Agua',price:20500,desc:'Celeste agua con bordado calado de flores en el escote y en las mangas, en el mismo tono. Delicada y súper femenina.',colors:['aqua'],sizes:['M'],sold:true,tag:'',photos:['fotos/remera-calada-puesta-1.jpg','fotos/bermuda-celeste-1.jpg','fotos/remera-calada-1.jpg','fotos/remera-calada-2.jpg']},
+  {id:'rem10',cat:'Remeras',shape:'remera',name:'Remera Full Bloom',price:23000,desc:'Negra con mangas de encaje floral. Estampa de flor en rosa lila con contornos plateados metalizados y la frase Live life in full bloom.',colors:['negro'],sizes:['M'],tag:'',photos:['fotos/remera-bloom-puesta-1.jpg','fotos/remera-bloom-puesta-2.jpg','fotos/bermuda-negra-puesta-2.jpg','fotos/remera-bloom-1.jpg','fotos/remera-bloom-2.jpg','fotos/remera-bloom-3.jpg']},
+  {id:'rem11',cat:'Remeras',shape:'remera',name:'Remera Just Living',price:23000,desc:'Negra con mangas de encaje floral. Estampa de cuadritos con flores y corazones en celeste, chocolate, rosa y amarillo flúo, con la frase Just Living.',colors:['negro'],sizes:['L'],tag:'',photos:['fotos/remera-justliving-puesta-1.jpg','fotos/remera-justliving-puesta-2.jpg','fotos/short-tachas-puesto-2.jpg','fotos/remera-justliving-1.jpg','fotos/remera-justliving-2.jpg']},
+  {id:'rem12',cat:'Remeras',shape:'remera',name:'Remera Wild & Cosmic',price:23000,desc:'Blanca con mangas de encaje floral, corte medio oversize. Estampa de tigre con alas, corazones y estrellas en fucsia, rosa y azul, con la frase Wild & Cosmic.',colors:['blanco'],sizes:['M'],tag:'',photos:['fotos/remera-wild-puesta-1.jpg','fotos/remera-wild-puesta-2.jpg','fotos/remera-wild-2.jpg','fotos/camisaco-crop-jean-0.jpg']},
+  {id:'rem13',cat:'Remeras',shape:'remera',name:'Remera Broderie Blanca',price:20500,desc:'Blanca lisa con bordado broderie de flores en el ruedo y en las mangas, con borde festoneado. Talle XL que calza más chico, tipo L.',colors:['blanco'],sizes:['XL'],tag:'',photos:['fotos/remera-broderie-1.jpg','fotos/remera-broderie-2.jpg','fotos/remera-broderie-3.jpg']},
+  {id:'rem14',cat:'Remeras',shape:'remera',name:'Remera La Dolce Vita',price:18000,desc:'Rosa claro, corte cropeado. Tres gatitos aplicados en tweed con hilos dorados, lentejuelas y animal print, con la frase La Dolce Vita.',colors:['rosaclaro'],sizes:['S/M'],tag:'',photos:['fotos/remera-dolcevita-1.jpg','fotos/camisaco-jean-puesto-2.jpg','fotos/camisaco-jean-puesto-1.jpg','fotos/blazer-bordo-1.jpg']},
+  {id:'rem15',cat:'Remeras',shape:'remera',name:'Remera Calada Beige',price:24000,desc:'Beige, con un borde bordado y calado de flores, terminado en ondas. Súper delicada y fácil de combinar. Calza justito: ni grande ni chica para un 2XL.',colors:['arena'],sizes:['2XL'],tag:'',photos:['fotos/pantalon-cebra-1.jpg','fotos/pantalon-cebra-2.jpg','fotos/camisaco-tiza-puesto-1.jpg']},
+  {id:'rem16',cat:'Remeras',shape:'remera',name:'Remera Mariposas con Brillos',price:22000,desc:'Blanca, con apliques bordados de mariposas y hojas a cada lado del cuello, salpicados de brillitos. Delicada y luminosa: queda divina con jean.',colors:['blanco'],sizes:['XL'],tag:'',photos:['fotos/remera-mariposas-1.jpg']},
+  {id:'rem17',cat:'Remeras',shape:'remera',name:'Remera Full of Stars',price:22000,desc:'Blanca, toda de encaje floral, con cuello en celeste. Estampa de tres estrellas en rosa y chocolate con la frase Full of Stars. Es talle M, pero le va tranquilamente a un L.',colors:['blanco'],sizes:['M/L'],tag:'New',photos:['fotos/remera-stars-puesta-1.jpg','fotos/remera-stars-puesta-2.jpg','fotos/remera-stars-puesta-3.jpg']},
+  {id:'sue1',cat:'Remeras',shape:'remera',name:'Suéter Cuadrillé Chocolate',price:38000,desc:'Tejido de manga corta con cuadrillé en chocolate y nude, con cuello, puños y cintura en chocolate liso y tajitos a los costados. Corte cortito, ideal con bermudas o pantalones de tiro alto. Es talle M, pero le va también a un L.',colors:['marron'],sizes:['M/L'],tag:'New',photos:['fotos/sueter-vichy-puesto-1.jpg','fotos/sueter-vichy-puesto-2.jpg','fotos/bermuda-blanca-2.jpg']},
+  {id:'sue2',cat:'Remeras',shape:'remera',name:'Suéter Ondas Rosa y Bordó',price:40000,desc:'Tejido de hilo calado y liviano, de manga corta, con rayas en ondas rosa y bordó. Corte amplio y cortito, ideal para el verano con bermudas o jeans. Talle único: va tranquilamente hasta un XL.',colors:['rosabordo'],sizes:['Único (hasta XL)'],tag:'New',photos:['fotos/sueter-ondas-puesto-1.jpg','fotos/bermuda-tiza-1.jpg','fotos/bermuda-tiza-2.jpg']},
+  {id:'sue3',cat:'Remeras',shape:'remera',name:'Suéter Ondas Chocolate y Crudo',price:40000,desc:'Tejido de hilo calado y liviano, de manga corta, con rayas en ondas chocolate y crudo. Corte amplio y cortito, ideal para el verano con bermudas o jeans. Talle único: va tranquilamente hasta un XL.',colors:['chococrudo'],sizes:['Único (hasta XL)'],tag:'New',photos:['fotos/sueter-ondas-choco-1.jpg','fotos/sueter-ondas-choco-2.jpg','fotos/sueter-ondas-choco-3.jpg']},
+  {id:'rem18',cat:'Remeras',shape:'remera',name:'Remera Broderie Calada',price:36200,desc:'Blanca, de algodón liviano, toda calada con flores bordadas y una tira de puntilla en el pecho. Manguita corta y corte suelto: fresca y súper delicada para el verano.',colors:['blanco'],sizes:['XL'],tag:'',photos:['fotos/blusa-calada-blanca-puesta-1.jpg','fotos/blusa-calada-blanca-1.jpg','fotos/blusa-calada-blanca-2.jpg']},
+{id:'pan1',cat:'Pantalones',shape:'remera',name:'Pantalón Cebra Verde',price:21000,desc:'Pantalón ancho de tela fresca y liviana, con estampa cebra en verde y crudo. Cintura con elástico y bolsillos. Súper cómodo y canchero para el verano.',colors:['cebra'],sizes:['XL (4-5)'],sold:true,tag:'',photos:['fotos/pantalon-cebra-2.jpg','fotos/pantalon-cebra-1.jpg']},
+  {id:'sho1',cat:'Pantalones',shape:'short',name:'Short de Jean Negro con Tachas',price:38500,desc:'Jean negro rígido, tiro alto, con tachas en los bolsillos y a lo largo de los costados, y ruedo desflecado. Es talle 46, pero al ser rígido le va bien también a un 44.',colors:['negro'],sizes:['44-46'],tag:'New',photos:['fotos/short-tachas-puesto-1.jpg','fotos/short-tachas-puesto-2.jpg','fotos/short-tachas-puesto-3.jpg','fotos/short-tachas-1.jpg','fotos/short-tachas-2.jpg','fotos/short-tachas-3.jpg']},
+  {id:'ber1',cat:'Pantalones',shape:'short',name:'Bermuda Negra Elastizada',price:40000,desc:'Bermuda de tiro alto en una mezcla de gabardina y jean elastizado, cómoda y con caída. Bolsillos grandes adelante estilo cargo. Un básico negro que combina con todo. Es talle 46, pero como es más holgadita calza tranquilamente hasta un 48-50.',colors:['negro'],sizes:['46-50'],sold:true,tag:'New',photos:['fotos/bermuda-negra-puesta-1.jpg','fotos/bermuda-negra-puesta-2.jpg','fotos/bermuda-negra-puesta-3.jpg','fotos/camisaco-crudo-puesto-2.jpg','fotos/camisaco-gastado-puesto-1.jpg','fotos/bermuda-negra-1.jpg','fotos/bermuda-negra-2.jpg','fotos/bermuda-negra-3.jpg']},
+  {id:'ber2',cat:'Pantalones',shape:'short',name:'Bermuda de Jean Azul con Brillitos',price:42000,desc:'Jean azul elastizado con brillitos en todo el frente. Bolsillos grandes adelante con un detalle sutil estilo carpintero. Es talle 46, pero al ser elastizada calza cómoda de un 44 a un 48.',colors:['denim'],sizes:['44-48'],tag:'New',photos:['fotos/bermuda-brillos-1.jpg','fotos/remera-stars-puesta-2.jpg','fotos/bermuda-brillos-2.jpg']},
+  {id:'ber3',cat:'Pantalones',shape:'short',name:'Bermuda de Jean Celeste con Brillitos',price:42000,desc:'Jean celeste clarito y elastizado, con brillitos en todo el frente. Bolsillos grandes adelante con un detalle sutil estilo carpintero. Es talle 46, pero al ser elastizada calza cómoda de un 44 a un 48.',colors:['jeancel'],sizes:['44-48'],tag:'New',photos:['fotos/bermuda-celeste-1.jpg','fotos/bermuda-celeste-2.jpg','fotos/bermuda-celeste-3.jpg']},
+  {id:'ber4',cat:'Pantalones',shape:'short',name:'Bermuda Blanca',price:40000,desc:'Bermuda blanca de tiro alto, con bolsillos grandes adelante estilo carpintero. Fresca, prolija y re fácil de combinar. Es talle 46, pero calza tranquilamente de un 42 a un 46.',colors:['blanco'],sizes:['42-46'],tag:'New',photos:['fotos/bermuda-blanca-1.jpg','fotos/bermuda-blanca-2.jpg','fotos/bermuda-blanca-3.jpg']},
+  {id:'ber5',cat:'Pantalones',shape:'short',name:'Bermuda Tiza',price:40000,desc:'Bermuda color tiza de tiro alto, con bolsillos grandes adelante estilo carpintero. Un tono clarito y suave, re fácil de combinar. El talle 46 calza tranquilamente de un 42 a un 44, y también está en talle 48.',colors:['tiza'],sizes:['46','48'],tag:'New',photos:['fotos/bermuda-tiza-1.jpg','fotos/bermuda-tiza-2.jpg','fotos/bermuda-tiza-3.jpg']},
+  {id:'ber6',cat:'Pantalones',shape:'short',name:'Bermuda Arena',price:40000,desc:'Bermuda color arena de tiro alto, con bolsillos grandes adelante estilo carpintero y costuras en contraste. Un neutro cálido que combina con todo. Es talle 46, pero calza tranquilamente de un 42 a un 46.',colors:['arena'],sizes:['42-46'],tag:'New',photos:['fotos/bermuda-arena-1.jpg','fotos/bermuda-arena-2.jpg','fotos/bermuda-arena-3.jpg']},
+  {id:'ber7',cat:'Pantalones',shape:'short',name:'Bermuda Verde Salvia',price:40000,desc:'Bermuda verde salvia de tiro alto, con bolsillos grandes adelante estilo carpintero. Un color soñado para el verano, que queda divino con remeras negras o blancas. Es talle 46, pero calza tranquilamente de un 42 a un 46.',colors:['salvia'],sizes:['42-46'],tag:'New',photos:['fotos/bermuda-salvia-1.jpg','fotos/bermuda-salvia-2.jpg','fotos/bermuda-salvia-3.jpg']},
+  {id:'jean2',cat:'Abrigos',shape:'camisa',name:'Camisaco Gris Topo',price:47700,desc:'Corte oversize en gris topo oscuro, sin flecos y con terminaciones prolijas abajo. Bolsillos grandes y botones a presión.',colors:['topo'],sizes:['3'],tag:'',photos:['fotos/camisaco-topo-puesto-1.jpg','fotos/camisaco-topo-puesto-2.jpg','fotos/camisaco-topo-1.jpg','fotos/camisaco-topo-2.jpg','fotos/camisaco-topo-3.jpg']},
+  {id:'acc1',cat:'Accesorios',shape:'bolso',name:'Sobre de Rafia Terracota',price:26000,desc:'Sobre de rafia tejida en espiral, canchero, coqueto y divino. Ideal para sumar a tus looks de verano, de día o de noche.',colors:['terracota'],sizes:['Único'],tag:'',photos:['fotos/sobre-rafia-terracota-1.jpg','fotos/sobre-rafia-terracota-2.jpg']},
+  {id:'acc2',cat:'Accesorios',shape:'bolso',name:'Sobre de Rafia Dorado',price:26000,desc:'Rafia con hilos dorados brillantes y trenzas en crudo tejidas en espiral. Un poquito más coqueto: ideal para acompañar un look de noche o una salida especial.',colors:['dorado'],sizes:['Único'],tag:'',photos:['fotos/sobre-rafia-dorado-1.jpg']},
+  {id:'op1',cat:'Oportunidades',shape:'remera',name:'Remera Surf',price:12000,old:16000,desc:'Negra con estampa del perrito surfista con anteojos de sol, entre flores hawaianas fucsia. Sumala a tu combo con un short de lino.',colors:['negro'],sizes:['4'],tag:'Oportunidad',photos:['fotos/combo-surf-1.jpg','fotos/combo-surf-2.jpg']},
+  {id:'op3',cat:'Oportunidades',shape:'remera',name:'Remera Salty Soul',price:12000,old:16000,desc:'Gris melange con estampa de caracola y perla en tonos pastel y la frase Salty Soul en rosa. Sumala a tu combo con un short de lino.',colors:['grismel'],sizes:['4'],tag:'Oportunidad',photos:['fotos/combo-gris.jpg']},
+  {id:'op6',cat:'Oportunidades',shape:'remera',name:'Remera Live in the Moment',price:12000,old:16000,desc:'Blanca con estampa de tortuguita marina y flor hibisco coral, con la frase Live in the Moment. Sumala a tu combo con un short de lino.',colors:['blanco'],sizes:['5'],tag:'Oportunidad',photos:['fotos/combo-beige.jpg']},
+  {id:'op2',cat:'Oportunidades',shape:'short',name:'Short de Lino Rayado Blanco',price:15000,desc:'Lino blanco con rayitas finas, pinzas adelante, bolsillos y cintura con lazo. Fresco y canchero para el verano.',colors:['rayablanco'],sizes:['4'],tag:'Oportunidad',photos:['fotos/camisaco-celeste-puesto-4.jpg','fotos/combo-surf-3.jpg','fotos/combo-negra.jpg']},
+  {id:'op4',cat:'Oportunidades',shape:'short',name:'Short de Lino Rayado Gris',price:15000,desc:'Lino gris con rayitas finas, pinzas adelante y bolsillos. Fresco y canchero para el verano.',colors:['rayagris'],sizes:['4'],tag:'Oportunidad',photos:['fotos/combo-gris.jpg']},
+  {id:'op5',cat:'Oportunidades',shape:'short',name:'Short de Lino Rayado Beige',price:15000,desc:'Lino beige rosado con rayitas finas, pinzas adelante y bolsillos. Fresco y canchero para el verano.',colors:['rayabeige'],sizes:['4'],tag:'Oportunidad',photos:['fotos/combo-beige.jpg']},
+];
+const money = n => '$' + n.toLocaleString('es-AR');
+const garment = (shape, color, uid) =>
+  `<defs><linearGradient id="g${uid}" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
+   <ellipse cx="100" cy="214" rx="62" ry="6" fill="#000" opacity=".1"/>
+   <path d="${SHAPES[shape]}" fill="${color}"/>
+   <path d="${SHAPES[shape]}" fill="url(#g${uid})" stroke="#000" stroke-opacity=".28" stroke-width="1.5" stroke-linejoin="round"/>
+   <g stroke="#000" stroke-opacity=".25" stroke-width="1.5" fill="#000" fill-opacity=".25">${DETAIL[shape]}</g>`;
+
+/* rail: guirnalda navideña */
+{
+  const svg = document.getElementById('rail');
+  const COL = [['#e6c46a','#b08a2e'],['#d98a95','#a24f5c'],['#f3e3d6','#cdb09c'],['#b8606c','#7d3a45'],['#e9d29a','#c19b46']];
+  const draw = () => {
+    const W = Math.max(320, svg.parentNode.clientWidth), H = W < 600 ? 150 : 190;
+    const n = Math.max(3, Math.round(W / 190)), seg = W / n, sag = W < 600 ? 26 : 34;
+    let d = 'M0 8', h = '', lights = '';
+    for (let k = 0; k < n; k++) {
+      const x0 = k * seg, x1 = x0 + seg, cx = x0 + seg / 2;
+      d += ` Q${cx} ${8 + sag * 2} ${x1} 8`;
+      for (let t = 1; t < 6; t++) {
+        const u = t / 6, x = (1 - u) * (1 - u) * x0 + 2 * u * (1 - u) * cx + u * u * x1, y = (1 - u) * (1 - u) * 8 + 2 * u * (1 - u) * (8 + sag * 2) + u * u * 8;
+        lights += `<circle class="tw" style="animation-delay:${((k * 5 + t) % 7) * .35}s" cx="${x}" cy="${y + 3}" r="3" fill="#f6dc8c"/>`;
+      }
+      const [a, b] = COL[k % COL.length], len = [40, 70, 52, 84, 60][k % 5] * (W < 600 ? .75 : 1), r = W < 600 ? 15 : 20, y0 = 8 + sag;
+      h += `<g class="bb" style="animation-delay:${k * .6}s"><line x1="${cx}" y1="${y0}" x2="${cx}" y2="${y0 + len}" stroke="#3b2920" stroke-width="1.2"/>
+        <rect x="${cx - 5}" y="${y0 + len}" width="10" height="7" rx="2" fill="#c9a24a"/>
+        <circle cx="${cx}" cy="${y0 + len + 7 + r}" r="${r}" fill="url(#bg${k % COL.length})"/>
+        <path d="M${cx - r * .8} ${y0 + len + 7 + r} q${r * .8} ${r * .35} ${r * 1.6} 0" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.6"/>
+        <ellipse cx="${cx - r * .35}" cy="${y0 + len + 7 + r * .6}" rx="${r * .22}" ry="${r * .32}" fill="#fff" opacity=".6"/></g>`;
+      if (k < n - 1) {
+        const sx = x1, sy = 8, sl = [26, 44, 34][k % 3] * (W < 600 ? .75 : 1), sr = W < 600 ? 8 : 10;
+        h += `<line x1="${sx}" y1="${sy}" x2="${sx}" y2="${sy + sl}" stroke="#3b2920" stroke-width="1"/>
+          <path transform="translate(${sx} ${sy + sl + sr})" d="${[0,1,2,3,4,5,6,7,8,9].map(q => { const ang = -Math.PI / 2 + q * Math.PI / 5, rr = q % 2 ? sr * .45 : sr; return `${q ? 'L' : 'M'}${(Math.cos(ang) * rr).toFixed(1)} ${(Math.sin(ang) * rr).toFixed(1)}`; }).join(' ')}Z" fill="#d4ad4a"/>`;
+      }
+    }
+    const defs = COL.map(([a, b], q) => `<radialGradient id="bg${q}" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".25" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></radialGradient>`).join('');
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    svg.innerHTML = `<defs>${defs}</defs><path d="${d}" fill="none" stroke="#5b7a5a" stroke-width="5" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#7d9b74" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>${lights}${h}`;
+  };
+  draw();
+  let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(draw, 150); });
+}
+
+/* chips */
+const cats = ['Todo', ...new Set(ITEMS.map(i => i.cat))];
+let cat = 'Todo';
+try { const saved = localStorage.getItem('mga-cat'); if (cats.includes(saved)) cat = saved; } catch (e) {}
+const chips = document.getElementById('chips');
+const renderChips = () => {
+  chips.innerHTML = cats.map(c => `<button class="chip" data-c="${c}" aria-pressed="${c === cat}">${c}</button>`).join('');
+};
+chips.addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  cat = b.dataset.c;
+  try { localStorage.setItem('mga-cat', cat); } catch (err) {}
+  renderChips(); renderGrid();
+});
+
+/* cards */
+const state = {};
+ITEMS.forEach(i => state[i.id] = {color: i.colors[0], size: null});
+const grid = document.getElementById('grid');
+const msgFor = (it, st) => `¡Hola! Me gusta la prenda "${it.name}" en color ${C[st.color][0]}${st.size ? ', talle ' + st.size : ''} (${money(it.price)}). ¿Está disponible?`;
+const card = (it, idx) => {
+  const st = state[it.id];
+  const vr = (it.variants || {})[st.color] || {};
+  const sizes = vr.sizes || it.sizes, photos = vr.photos || it.photos;
+  if (st.size && !sizes.includes(st.size)) st.size = null;
+  if (sizes.length === 1 && !st.size) st.size = sizes[0];
+  return `<article class="item${it.sold ? ' sold' : ''}" data-id="${it.id}">
+    <div class="pic" style="background:${TILE[idx % TILE.length]}">
+      ${it.sold ? '<span class="tag vend">Vendido</span>' : it.tag && it.tag !== 'New' ? `<span class="tag${it.tag === 'Oportunidad' ? ' op' : ''}">${it.tag}</span>` : ''}
+      ${photos ? `<div class="gal">${photos.map((f, i) => `<img src="${f}" alt="${it.name}, foto ${i + 1}" loading="lazy">`).join('')}</div>${photos.length > 1 ? `<span class="gcount">${photos.length} fotos</span><button class="gbtn prev" data-d="-1" aria-label="Foto anterior">‹</button><button class="gbtn next" data-d="1" aria-label="Foto siguiente">›</button>` : ''}<button class="zoom" aria-label="Ver fotos en grande"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button>` : `<svg viewBox="0 0 200 220" role="img" aria-label="${it.name} en color ${C[st.color][0]}">${garment(it.shape, C[st.color][1], it.id)}</svg>`}
+    </div>
+    <div class="body">
+      ${it.tag === 'New' && !it.sold ? '<span class="new">New</span>' : ''}
+      <div class="row"><h3>${it.name}</h3><span class="price${it.old ? ' op' : ''}">${it.old ? `<s>${money(it.old)}</s>` : ''}${money(it.price)}</span></div>
+      ${it.sold ? '<div class="cuotas">¡Se vendió! Escribime y te muestro algo parecido</div>' : '<div class="cuotas">Transferencia o 3 cuotas sin interés</div>'}
+      <p class="desc">${it.desc}</p>
+      ${it.sold ? `<div class="acts"><a class="buy alt" href="https://wa.me/${WA}?text=${encodeURIComponent('¡Hola! Vi que se vendió el ' + it.name + '. ¿Tenés algo similar?')}" target="_blank" rel="noopener">Consultá por algo similar</a></div>` : `<div><div class="lbl">Color: <b>${C[st.color][0]}</b></div>
+        <div class="dots">${it.colors.map(c => `<button class="dot" data-k="color" data-v="${c}" style="background:${C[c][1]}" aria-label="${C[c][0]}" aria-pressed="${c === st.color}"></button>`).join('')}</div></div>
+      <div><div class="lbl">Talle${st.size ? ': <b>' + st.size + '</b>' : ''}</div>
+        <div class="sizes">${sizes.map(z => `<button class="sz" data-k="size" data-v="${z}" aria-pressed="${z === st.size}" ${(it.out || []).includes(z) ? 'disabled title="Sin stock"' : ''}>${z}</button>`).join('')}</div>
+        <div class="hint" aria-live="polite"></div></div>
+      <div class="acts"><a class="buy" href="https://wa.me/${WA}?text=${encodeURIComponent(msgFor(it, st))}" target="_blank" rel="noopener"><span class="w">Pedir por&nbsp;</span>WhatsApp</a><a class="buy alt ig" href="${IG}" target="_blank" rel="noopener"><span class="w">Por&nbsp;</span>Instagram</a></div>`}
+    </div>
+  </article>`;
+};
+const renderGrid = () => {
+  const order = cats.slice(1);
+  const list = ITEMS.filter(i => cat === 'Todo' || i.cat === cat).map((it, k) => [it, k]).sort((a, b) => (order.indexOf(a[0].cat) - order.indexOf(b[0].cat)) || ((a[0].sold ? 1 : 0) - (b[0].sold ? 1 : 0)) || (a[1] - b[1])).map(x => x[0]);
+  let banner = false;
+  grid.innerHTML = list.length ? list.map(it => { let b = ''; if (it.cat === 'Oportunidades' && !banner) { banner = true; b = '<div class="combo"><b>Armá tu combo</b><span>Elegí la remera y el short que más te gusten: <strong>remera + short de lino = $27.000</strong> ✨</span></div>'; } return b + card(it, ITEMS.indexOf(it)); }).join('') : '<p class="empty">No hay prendas en esta categoría.</p>';
+};
+grid.addEventListener('click', e => {
+  const art = e.target.closest('.item'); if (!art) return;
+  const gb = e.target.closest('.gbtn');
+  if (gb) { const g = art.querySelector('.gal'); g.scrollBy({left: g.clientWidth * gb.dataset.d, behavior: 'smooth'}); return; }
+  if (e.target.closest('.zoom') || e.target.closest('.gal img')) { const g = art.querySelector('.gal'); openLb(ITEMS.find(i => i.id === art.dataset.id), Math.round(g.scrollLeft / g.clientWidth)); return; }
+  const it = ITEMS.find(i => i.id === art.dataset.id), st = state[it.id];
+  const b = e.target.closest('[data-k]');
+  if (b) {
+    st[b.dataset.k] = b.dataset.v;
+    const tmp = document.createElement('div');
+    tmp.innerHTML = card(it, ITEMS.indexOf(it));
+    art.replaceWith(tmp.firstElementChild);
+    grid.querySelector(`[data-id="${it.id}"] [data-k="${b.dataset.k}"][data-v="${b.dataset.v}"]`)?.focus();
+    return;
+  }
+  if (e.target.closest('.buy') && !st.size) {
+    e.preventDefault();
+    const sz = art.querySelector('.sizes');
+    sz.classList.remove('warn'); void sz.offsetWidth; sz.classList.add('warn');
+    art.querySelector('.hint').textContent = 'Elegí un talle para consultarla';
+    return;
+  }
+  if (e.target.closest('.ig')) {
+    const h = art.querySelector('.hint');
+    try { navigator.clipboard.writeText(msgFor(it, st)).then(() => { h.textContent = 'Mensaje copiado: pegalo en el chat de Instagram'; }, () => {}); } catch (err) {}
+  }
+});
+
+/* size table */
+const TAB = [['XS',80,62,88,60],['S',86,68,94,62],['M',92,74,100,64],['L',98,80,106,66],['XL',104,86,112,68]];
+
+
+/* steps */
+const ic = (d) => `<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="var(--lav)"/><g fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${d}</g></svg>`;
+const STEPS = [
+  [ic('<path d="M14 16 h16 l-2 16 h-12 z M18 16 q0 -6 4 -6 q4 0 4 6"/>'),'Elegí lo que te gusta','Marcá color y talle, y tocá “Pedir por WhatsApp”: se abre el chat con tu mensaje listo. Si preferís Instagram, se copia tu consulta para pegarla.'],
+  [ic('<path d="M12 18 h20 v12 h-20 z M12 22 h20"/>'),'Pagá como te quede cómodo','Débito, crédito en 3 cuotas sin interés o transferencia.'],
+  [ic('<path d="M10 16 h16 v12 h-16 z M26 20 h5 l3 4 v4 h-8"/><circle cx="15" cy="29" r="2.5"/><circle cx="30" cy="29" r="2.5"/>'),'Te la enviamos','Envíos a todo el país desde Laprida, Buenos Aires.'],
+  [ic('<path d="M14 20 a8 8 0 1 1 2 8 M14 14 v6 h6"/>'),'¿Dudas con el talle?','Escribinos y te pasamos las medidas exactas de la prenda.']
+];
+document.getElementById('steps').innerHTML = STEPS.map(([i, t, d]) => `<li>${i}<div><b>${t}</b>${d}</div></li>`).join('');
+
+renderChips(); renderGrid();
+}
+</script>
+<div class="lb" role="dialog" aria-modal="true" aria-label="Fotos en grande"><div class="lbgal"></div><span class="lbt"></span><span class="lbn"></span><button class="lbb prev" data-d="-1" aria-label="Foto anterior">‹</button><button class="lbb next" data-d="1" aria-label="Foto siguiente">›</button><button class="lbx" aria-label="Cerrar">×</button></div>
+<script>
+(() => {
+  const lb = document.querySelector('.lb'), lg = lb.querySelector('.lbgal'), ln = lb.querySelector('.lbn'), lt = lb.querySelector('.lbt');
+  let n = 0, back = null;
+  const idx = () => Math.round(lg.scrollLeft / lg.clientWidth);
+  const upd = () => { ln.textContent = n > 1 ? `${idx() + 1} / ${n}` : ''; lb.querySelectorAll('.lbb').forEach(b => b.style.display = n > 1 ? '' : 'none'); };
+  window.openLb = (it, i) => {
+    back = document.activeElement; n = it.photos.length; lt.textContent = it.name;
+    lg.innerHTML = it.photos.map((f, k) => `<img src="${f}" alt="${it.name}, foto ${k + 1}">`).join('');
+    lb.classList.add('on'); document.body.style.overflow = 'hidden';
+    lg.scrollLeft = lg.clientWidth * (i || 0); upd(); lb.querySelector('.lbx').focus();
+  };
+  const close = () => { lb.classList.remove('on'); document.body.style.overflow = ''; lg.innerHTML = ''; back?.focus(); };
+  lg.addEventListener('scroll', upd, {passive: true});
+  lb.addEventListener('click', e => {
+    const b = e.target.closest('.lbb');
+    if (b) { lg.scrollBy({left: lg.clientWidth * b.dataset.d, behavior: 'smooth'}); return; }
+    if (e.target.closest('.lbx') || e.target.tagName !== 'IMG') close();
+  });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') lg.scrollBy({left: lg.clientWidth * (e.key === 'ArrowRight' ? 1 : -1), behavior: 'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
