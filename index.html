@@ -151,7 +151,7 @@ thead th{border-bottom:2px solid var(--ink);font-weight:700}
         <p>Ropita y accesorios para mujeres auténticas. Elegí tu talle y color, y pedila por WhatsApp o Instagram. Pagá con transferencia o en 3 cuotas sin interés.</p>
       </div>
     </div>
-    <div class="rail"><svg id="rail" aria-hidden="true"></svg><p class="fiesta"><b>Se viene la Navidad</b><span>Regalá (o regalate) algo auténtico para estas fiestas ✨</span></p></div>
+    <div class="rail"><svg id="rail" aria-hidden="true"></svg><p class="fiesta"><b>Verano auténtico</b><span>Looks frescos y cancheros para disfrutar todo el verano ☀️</span></p></div>
   </div>
 </header>
 <div class="note">Envíos a todo el país · Transferencia, débito o 3 cuotas sin interés</div>
@@ -316,40 +316,31 @@ const garment = (shape, color, uid) =>
    <path d="${SHAPES[shape]}" fill="url(#g${uid})" stroke="#000" stroke-opacity=".28" stroke-width="1.5" stroke-linejoin="round"/>
    <g stroke="#000" stroke-opacity=".25" stroke-width="1.5" fill="#000" fill-opacity=".25">${DETAIL[shape]}</g>`;
 
-/* rail: guirnalda navideña */
+/* rail: tendedero de verano */
 {
   const svg = document.getElementById('rail');
-  const COL = [['#e6c46a','#b08a2e'],['#d98a95','#a24f5c'],['#f3e3d6','#cdb09c'],['#b8606c','#7d3a45'],['#e9d29a','#c19b46']];
+  const COL = ['#e3c4b0','#9aae8c','#a9cbe8','#c97a5c','#f1ead9','#e6c46a','#d79aa2'];
+  const SH = ['remera','short','camisa','vestido','top','pollera'];
   const draw = () => {
-    const W = Math.max(320, svg.parentNode.clientWidth), H = W < 600 ? 150 : 190;
-    const n = Math.max(3, Math.round(W / 190)), seg = W / n, sag = W < 600 ? 26 : 34;
-    let d = 'M0 8', h = '', lights = '';
+    const W = Math.max(320, svg.parentNode.clientWidth), small = W < 600, H = small ? 130 : 170;
+    const n = Math.max(4, Math.round(W / (small ? 95 : 130))), seg = W / n, sag = small ? 14 : 20, sc = small ? .36 : .5;
+    const y = x => 10 + 4 * sag * (x / W) * (1 - x / W);
+    let h = '';
     for (let k = 0; k < n; k++) {
-      const x0 = k * seg, x1 = x0 + seg, cx = x0 + seg / 2;
-      d += ` Q${cx} ${8 + sag * 2} ${x1} 8`;
-      for (let t = 1; t < 6; t++) {
-        const u = t / 6, x = (1 - u) * (1 - u) * x0 + 2 * u * (1 - u) * cx + u * u * x1, y = (1 - u) * (1 - u) * 8 + 2 * u * (1 - u) * (8 + sag * 2) + u * u * 8;
-        lights += `<circle class="tw" style="animation-delay:${((k * 5 + t) % 7) * .35}s" cx="${x}" cy="${y + 3}" r="3" fill="#f6dc8c"/>`;
-      }
-      const [a, b] = COL[k % COL.length], len = [40, 70, 52, 84, 60][k % 5] * (W < 600 ? .75 : 1), r = W < 600 ? 15 : 20, y0 = 8 + sag;
-      h += `<g class="bb" style="animation-delay:${k * .6}s"><line x1="${cx}" y1="${y0}" x2="${cx}" y2="${y0 + len}" stroke="#3b2920" stroke-width="1.2"/>
-        <rect x="${cx - 5}" y="${y0 + len}" width="10" height="7" rx="2" fill="#c9a24a"/>
-        <circle cx="${cx}" cy="${y0 + len + 7 + r}" r="${r}" fill="url(#bg${k % COL.length})"/>
-        <path d="M${cx - r * .8} ${y0 + len + 7 + r} q${r * .8} ${r * .35} ${r * 1.6} 0" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.6"/>
-        <ellipse cx="${cx - r * .35}" cy="${y0 + len + 7 + r * .6}" rx="${r * .22}" ry="${r * .32}" fill="#fff" opacity=".6"/></g>`;
-      if (k < n - 1) {
-        const sx = x1, sy = 8, sl = [26, 44, 34][k % 3] * (W < 600 ? .75 : 1), sr = W < 600 ? 8 : 10;
-        h += `<line x1="${sx}" y1="${sy}" x2="${sx}" y2="${sy + sl}" stroke="#3b2920" stroke-width="1"/>
-          <path transform="translate(${sx} ${sy + sl + sr})" d="${[0,1,2,3,4,5,6,7,8,9].map(q => { const ang = -Math.PI / 2 + q * Math.PI / 5, rr = q % 2 ? sr * .45 : sr; return `${q ? 'L' : 'M'}${(Math.cos(ang) * rr).toFixed(1)} ${(Math.sin(ang) * rr).toFixed(1)}`; }).join(' ')}Z" fill="#d4ad4a"/>`;
-      }
+      const cx = seg * (k + .5), cy = y(cx), shape = SH[k % SH.length], col = COL[(k * 3) % COL.length];
+      const top = shape === 'short' || shape === 'pollera' ? (shape === 'short' ? 56 : 40) : (shape === 'top' ? 22 : 20);
+      h += `<g class="bb" style="animation-delay:${(k % 5) * .7}s"><g transform="translate(${cx - 100 * sc} ${cy - top * sc + 2}) scale(${sc})">
+        <path d="${SHAPES[shape]}" fill="${col}" stroke="#3b2920" stroke-opacity=".3" stroke-width="2.5" stroke-linejoin="round"/>
+        <g stroke="#3b2920" stroke-opacity=".28" stroke-width="2.5" fill="#3b2920" fill-opacity=".28">${DETAIL[shape]}</g></g>
+        <rect x="${cx - 22 * sc - 3}" y="${cy - 7}" width="6" height="16" rx="2" fill="#b98a55"/><rect x="${cx + 22 * sc - 3}" y="${cy - 7}" width="6" height="16" rx="2" fill="#b98a55"/></g>`;
     }
-    const defs = COL.map(([a, b], q) => `<radialGradient id="bg${q}" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".25" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></radialGradient>`).join('');
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-    svg.innerHTML = `<defs>${defs}</defs><path d="${d}" fill="none" stroke="#5b7a5a" stroke-width="5" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#7d9b74" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/>${lights}${h}`;
+    svg.innerHTML = `<path d="M0 10 Q${W / 2} ${10 + 2 * sag} ${W} 10" fill="none" stroke="#a88a64" stroke-width="2.5" stroke-linecap="round"/>${h}`;
   };
   draw();
   let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(draw, 150); });
 }
+
 
 /* chips */
 const cats = ['Todo', ...new Set(ITEMS.map(i => i.cat))];
